@@ -1,5 +1,5 @@
 # Manoj Kumar — Portfolio
 
-A responsive static portfolio built with semantic HTML, Bootstrap 5, and one custom stylesheet. Hosted with GitHub Pages.
+A responsive personal portfolio built with semantic HTML, Bootstrap 5, and a custom stylesheet. It is designed to deploy directly from GitHub Pages without a build step or package installation.
 
-The page uses `portrait.jpg` and `Manoj-Kumar-CV.pdf`; Bootstrap, icons, and fonts are loaded from their public CDNs. No build step or package installation is required.
+The site uses the local `portrait.jpeg` and `Manoj-Kumar-CV.pdf` assets. Bootstrap, icons, and fonts are loaded from public CDNs; the GitHub contribution chart is linked to the public profile `manojkumar101`.
